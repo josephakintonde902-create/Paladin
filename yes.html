@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="She said YES on Valentine's Day!">
+  <title>My Valentine 💖</title>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 20px;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow-x: hidden;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .card {
+      text-align: center;
+      max-width: 600px;
+      width: 100%;
+    }
+
+    img {
+      width: 100%;
+      max-width: 320px;
+      max-height: 280px;
+      object-fit: contain;
+      opacity: 0;
+      transform: scale(0.8);
+      filter: drop-shadow(0 20px 30px rgba(0,0,0,0.25));
+      display: block;
+      margin: 0 auto;
+    }
+
+    h1 {
+      color: white;
+      font-size: clamp(28px, 8vw, 48px);
+      margin-top: 20px;
+      margin-bottom: 15px;
+      opacity: 0;
+      text-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    p {
+      color: #fff;
+      font-size: clamp(18px, 5vw, 24px);
+      opacity: 0;
+      margin: 0;
+    }
+
+    /* Mobile phones */
+    @media (max-width: 480px) {
+      body {
+        padding: 15px;
+      }
+
+      img {
+        max-width: 280px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img src="anime-style-scene-with-people-showing-affection-outdoors-street.jpg" alt="Anime Hug">
+    <h1>She said YES 💖</h1>
+    <p>Happy Valentine’s Day 🌸</p>
+  </div>
+
+  <script>
+    gsap.to("img", {
+      opacity: 1,
+      scale: 1,
+      duration: 1.8,
+      ease: "power3.out"
+    });
+
+    gsap.to("h1", {
+      opacity: 1,
+      delay: 1.2,
+      duration: 1
+    });
+
+    gsap.to("p", {
+      opacity: 1,
+      delay: 1.8,
+      duration: 1
+    });
+  </script>
+
+</body>
+</html>
+

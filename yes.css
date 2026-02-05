@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  background: linear-gradient(to bottom, #e63946, #ff758f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.love-card {
+  width: 100%;
+  max-width: 340px;
+  padding: 30px 20px;
+  border-radius: 24px;
+  text-align: center;
+  background: linear-gradient(to bottom, #ff6f91, #ff4d6d);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  color: white;
+}
+
+.hug-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* 💖 HUG ANIMATION */
+.hug-image {
+  width: clamp(180px, 70vw, 220px);
+  animation: hug 2s infinite ease-in-out;
+}
+
+/* Hug = gentle squeeze + sway */
+@keyframes hug {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  25% {
+    transform: scale(1.04) rotate(-1deg);
+  }
+  50% {
+    transform: scale(1.07) rotate(1deg);
+  }
+  75% {
+    transform: scale(1.04) rotate(-1deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+h1 {
+  font-size: clamp(28px, 8vw, 36px);
+  margin-bottom: 10px;
+}
+
+.line1 {
+  font-size: clamp(16px, 4vw, 18px);
+  margin-bottom: 6px;
+}
+
+.line2 {
+  font-size: clamp(18px, 5vw, 20px);
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+  body {
+    padding: 15px;
+  }
+  
+  .love-card {
+    padding: 20px 15px;
+  }
+}
+
+/* Tablets and larger */
+@media (min-width: 768px) {
+  body {
+    padding: 30px;
+  }
+}
